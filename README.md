@@ -21,4 +21,6 @@ This repository may include work related to:
 
 New assignments and projects will be added as the internship progresses.
 
-**Internship Organization:** Nexlevr
+Organization: @Nexlevr
+
+Submitted as part of the NEXLEVR Internship Program.
