@@ -68,6 +68,14 @@ The research covered:
 
 **Deliverable:** One-page sourced market research brief.
 
+## Task 06: Quarterly OKRs
+
+**Description:** A proposed set of Q1 2027 OKRs (1 January to 31 March) for Nexlevr's free, self-paced student internship. It has three objectives, each with three measurable key results, covering task completion, verification quality and a pilot of paid portfolio reviews.
+
+**Objective:** To set clear quarterly goals and show how each key result will be measured, using a defined method and data source.
+
+**Note:** Targets are draft assumptions, to be checked against actual figures.
+
 
 **Submitted as part of the internship program at [@Nevxlevr](https://github.com/Nevxlevr).
 
