@@ -34,6 +34,20 @@ This repository contains the tasks and assignments completed as part of my inter
 
 **Description:** Conducted a competitive analysis of five cybersecurity education and services companies, evaluating their business models, target audiences, competitive advantages, and limitations. Developed a SWOT analysis for Nevxlevr and proposed strategic recommendations to strengthen its market positioning.
 
+## Task 03: Leadership KPI Dashboard Specification
+
+**Organization:** Nevxlevr
+
+**Description:** Developed a leadership-focused KPI dashboard featuring 10 key performance indicators across business growth, financial performance, project operations, customer experience, and talent development. Defined each metric's measurement method, proposed data sources, and review cadence.
+
+**Deliverables:**
+- Excel KPI Dashboard
+- PDF KPI Dashboard Specification
+
+**Objective:** To provide leadership with a structured framework for monitoring organizational performance and supporting data-driven decision-making.
+
 **Submitted as part of the internship program at [@Nevxlevr](https://github.com/Nevxlevr).
+
+
 
 
