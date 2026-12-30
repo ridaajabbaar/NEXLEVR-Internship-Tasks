@@ -46,6 +46,15 @@ This repository contains the tasks and assignments completed as part of my inter
 
 **Objective:** To provide leadership with a structured framework for monitoring organizational performance and supporting data-driven decision-making.
 
+### Task 04: Strategy Memo
+Developed a strategy memo evaluating whether Nexlevr should launch a paid B2C AI-skills learning product.
+
+The memo explores alternative strategic options, evaluates their potential advantages and challenges, and presents a recommendation supported by strategic reasoning.
+
+## Repository Updates
+
+Additional assignments, research, and project deliverables will be added as the internship progresses.
+
 **Submitted as part of the internship program at [@Nevxlevr](https://github.com/Nevxlevr).
 
 
